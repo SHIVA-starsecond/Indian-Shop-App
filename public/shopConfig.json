@@ -1,0 +1,232 @@
+{
+  "isSubscriptionActive": true,
+  "shop": {
+    "name": "Annapurna Kirana & Fresh Mart",
+    "shortName": "Annapurna",
+    "tagline": "Fresh Daily Essentials, Staples & Express Local Delivery",
+    "category": "Kirana & Daily Needs",
+    "establishedYear": 2014,
+    "logoUrl": "",
+    "phoneNumber": "+91 98765 43210",
+    "whatsappNumber": "919876543210",
+    "address": {
+      "line1": "Shop No. 14, Ground Floor, Shanti Nagar Market",
+      "line2": "Opposite Metro Pillar 42, MG Road",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "pincode": "302001",
+      "landmark": "Near Central Park Gate 2"
+    },
+    "googleMapsUrl": "https://maps.google.com/?q=26.9124,75.7873",
+    "currencySymbol": "₹",
+    "deliveryNote": "Free home delivery within 3 km on orders above ₹299. UPI & Cash on Delivery accepted.",
+    "highlights": [
+      "Free Delivery > ₹299",
+      "UPI & Cash Accepted",
+      "Same-Day Dispatch",
+      "Fresh Stock Daily"
+    ]
+  },
+  "businessHours": {
+    "timezone": "Asia/Kolkata",
+    "schedule": {
+      "monday": { "open": "08:00", "close": "21:30", "isClosed": false },
+      "tuesday": { "open": "08:00", "close": "21:30", "isClosed": false },
+      "wednesday": { "open": "08:00", "close": "21:30", "isClosed": false },
+      "thursday": { "open": "08:00", "close": "21:30", "isClosed": false },
+      "friday": { "open": "08:00", "close": "21:30", "isClosed": false },
+      "saturday": { "open": "08:00", "close": "22:00", "isClosed": false },
+      "sunday": { "open": "09:00", "close": "20:00", "isClosed": false }
+    }
+  },
+  "themeColors": {
+    "primary": "#0f766e",
+    "primaryHover": "#0d5e58",
+    "primaryForeground": "#ffffff",
+    "secondary": "#fff7ed",
+    "accent": "#ea580c",
+    "background": "#fafaf9",
+    "surface": "#ffffff",
+    "textPrimary": "#1c1917",
+    "textMuted": "#57534e"
+  },
+  "catalog": {
+    "categories": [
+      "Atta, Rice & Dal",
+      "Dairy & Breakfast",
+      "Spices & Oil",
+      "Snacks & Beverages",
+      "Puja & Household"
+    ],
+    "products": [
+      {
+        "id": "sharbat-atta-5kg",
+        "name": "MP Sharbati Chakki Atta",
+        "localName": "Gehu Atta Fresh Stone Ground",
+        "category": "Atta, Rice & Dal",
+        "price": 245,
+        "mrp": 275,
+        "unit": "5 kg",
+        "description": "Soft rotis all day, freshly milled whole wheat flour.",
+        "imageUrl": "",
+        "isVeg": true,
+        "inStock": true,
+        "featured": true
+      },
+      {
+        "id": "basmati-rice-5kg",
+        "name": "Aged Royal Basmati Rice",
+        "localName": "Basmati Chawal Long Grain",
+        "category": "Atta, Rice & Dal",
+        "price": 540,
+        "mrp": 620,
+        "unit": "5 kg",
+        "description": "Extra-long aromatic grains ideal for pulao and biryani.",
+        "imageUrl": "",
+        "isVeg": true,
+        "inStock": true,
+        "featured": true
+      },
+      {
+        "id": "toor-dal-1kg",
+        "name": "Unpolished Toor / Arhar Dal",
+        "localName": "Arhar Dal Desi",
+        "category": "Atta, Rice & Dal",
+        "price": 168,
+        "mrp": 190,
+        "unit": "1 kg",
+        "description": "Farm-sourced unpolished yellow lentils for daily tadka dal.",
+        "imageUrl": "",
+        "isVeg": true,
+        "inStock": true,
+        "featured": false
+      },
+      {
+        "id": "bilona-ghee-500ml",
+        "name": "A2 Bilona Cow Ghee",
+        "localName": "Desi Ghee Shuddh",
+        "category": "Dairy & Breakfast",
+        "price": 620,
+        "mrp": 699,
+        "unit": "500 ml",
+        "description": "Traditional slow-churned granular desi ghee in glass jar.",
+        "imageUrl": "",
+        "isVeg": true,
+        "inStock": true,
+        "featured": true
+      },
+      {
+        "id": "fresh-paneer-200g",
+        "name": "Fresh Malai Paneer",
+        "localName": "Taza Paneer",
+        "category": "Dairy & Breakfast",
+        "price": 92,
+        "mrp": 100,
+        "unit": "200 g",
+        "description": "Soft morning-batch dairy paneer, zero preservatives.",
+        "imageUrl": "",
+        "isVeg": true,
+        "inStock": true,
+        "featured": false
+      },
+      {
+        "id": "indori-poha-1kg",
+        "name": "Thick Indori Poha",
+        "localName": "Chiwda Poha Nashta",
+        "category": "Dairy & Breakfast",
+        "price": 68,
+        "mrp": 80,
+        "unit": "1 kg",
+        "description": "Fluffy, quick-rinse flattened rice for morning breakfast.",
+        "imageUrl": "",
+        "isVeg": true,
+        "inStock": true,
+        "featured": false
+      },
+      {
+        "id": "kachchi-ghani-mustard-1l",
+        "name": "Kachchi Ghani Mustard Oil",
+        "localName": "Sarson Tel Cold Pressed",
+        "category": "Spices & Oil",
+        "price": 175,
+        "mrp": 205,
+        "unit": "1 L",
+        "description": "Wood-pressed pure mustard oil with authentic pungency.",
+        "imageUrl": "",
+        "isVeg": true,
+        "inStock": true,
+        "featured": true
+      },
+      {
+        "id": "selam-haldi-200g",
+        "name": "Salem Pure Turmeric Powder",
+        "localName": "Haldi Masala",
+        "category": "Spices & Oil",
+        "price": 78,
+        "mrp": 90,
+        "unit": "200 g",
+        "description": "High-curcumin aromatic haldi ground at low temperature.",
+        "imageUrl": "",
+        "isVeg": true,
+        "inStock": true,
+        "featured": false
+      },
+      {
+        "id": "assam-ctc-chai-500g",
+        "name": "Assam Gold CTC Masala Chai",
+        "localName": "Chai Patti Kadak",
+        "category": "Snacks & Beverages",
+        "price": 230,
+        "mrp": 260,
+        "unit": "500 g",
+        "description": "Strong malty Assam tea leaves blended for rich kadak chai.",
+        "imageUrl": "",
+        "isVeg": true,
+        "inStock": true,
+        "featured": true
+      },
+      {
+        "id": "bikaneri-bhujia-400g",
+        "name": "Crispy Bikaneri Bhujia",
+        "localName": "Namkeen Sev",
+        "category": "Snacks & Beverages",
+        "price": 110,
+        "mrp": 125,
+        "unit": "400 g",
+        "description": "Authentic moth-bean namkeen seasoned with black pepper & cloves.",
+        "imageUrl": "",
+        "isVeg": true,
+        "inStock": true,
+        "featured": false
+      },
+      {
+        "id": "sandalwood-agarbatti-pack",
+        "name": "Chandan Puja Agarbatti",
+        "localName": "Dhoop Incense Sticks",
+        "category": "Puja & Household",
+        "price": 55,
+        "mrp": 65,
+        "unit": "100 sticks",
+        "description": "Soothing natural sandalwood fragrance for daily aarti.",
+        "imageUrl": "",
+        "isVeg": true,
+        "inStock": true,
+        "featured": false
+      },
+      {
+        "id": "brass-diya-cotton-wicks",
+        "name": "Pooja Cotton Wicks & Camphor",
+        "localName": "Batti Kapoor Combo",
+        "category": "Puja & Household",
+        "price": 85,
+        "mrp": 100,
+        "unit": "Combo Pack",
+        "description": "Pure cotton gol batti paired with smokeless bhimseni camphor.",
+        "imageUrl": "",
+        "isVeg": true,
+        "inStock": false,
+        "featured": false
+      }
+    ]
+  }
+}
